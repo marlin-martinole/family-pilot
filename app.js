@@ -1,7 +1,7 @@
 import {initializeApp} from 'https://www.gstatic.com/firebasejs/11.10.0/firebase-app.js';
 import {getAuth,signInWithEmailAndPassword,onAuthStateChanged,signOut,setPersistence,browserSessionPersistence,inMemoryPersistence,sendPasswordResetEmail} from 'https://www.gstatic.com/firebasejs/11.10.0/firebase-auth.js';
 import {initializeFirestore,memoryLocalCache,collection,onSnapshot,addDoc,updateDoc,doc,serverTimestamp} from 'https://www.gstatic.com/firebasejs/11.10.0/firebase-firestore.js';
-const config={apiKey:"AIzaSyD2e_fd0qnirU8KXeA98nkd3YNUPB0m3LA",authDomain:"family-pilot-4e89f.firebaseapp.com",projectId:"family-pilot-4e89f",appId:"1:741871262418:web:e1f0c506cab2fb73602b0b"};
+const config={"apiKey":"AIzaSyD2e_fdOqnirU8KXeA98nkd3YNUPB0m3LA","authDomain":"family-pilot-4e89f.firebaseapp.com","projectId":"family-pilot-4e89f","storageBucket":"family-pilot-4e89f.firebasestorage.app","messagingSenderId":"741871262418","appId":"1:741871262418:web:e1f0c506cab2fb73602b0b","measurementId":"G-QF8YFTLPCS"};
 const firebase=initializeApp(config), auth=getAuth(firebase),db=initializeFirestore(firebase,{localCache:memoryLocalCache()});
 const $=id=>document.getElementById(id),root=$('content'), items=collection(db,'family','workspace','items');let data=[],user=null,stop=null,page='home',ready=false;
 const e=(tag,txt,cls)=>{let n=document.createElement(tag);if(txt!==undefined)n.textContent=txt;if(cls)n.className=cls;return n};
